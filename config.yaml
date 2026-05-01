@@ -1,0 +1,12 @@
+server_port: 8090
+timezone: "America/New_York"
+rtpr:
+  api_base: "https://api.rtpr.io"
+  websocket_url: "wss://ws.rtpr.io"
+  default_tickers: ["*"]
+  initial_limit: 80
+  max_articles: 500
+  reconnect_min_seconds: 2
+  reconnect_max_seconds: 30
+logging:
+  level: info

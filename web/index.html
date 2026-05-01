@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>newstorrent</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">newstorrent</div>
+    <div class="topStatus">
+      <span id="statusDot" class="dot"></span>
+      <span id="statusText">starting</span>
+      <span id="subText" class="subText">firehose</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="toolbar">
+      <form id="subForm" class="subForm">
+        <label for="tickerInput">Subscription</label>
+        <div class="inputRow">
+          <input id="tickerInput" autocomplete="off" spellcheck="false" placeholder="AAPL, TSLA, NVDA or *">
+          <button class="primary" type="submit">Apply</button>
+          <button id="firehoseBtn" type="button">Firehose</button>
+        </div>
+      </form>
+      <div class="tools">
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="clearBtn" type="button">Clear</button>
+        <span id="countText" class="countText">0 items</span>
+      </div>
+    </section>
+
+    <section class="feedShell">
+      <div class="feedHead">
+        <div>
+          <h1>Live wire</h1>
+          <p>Newest releases stay on top. Hover the feed to hold incoming items in place.</p>
+        </div>
+        <button id="pendingBtn" class="pendingBtn" type="button" hidden>0 waiting</button>
+      </div>
+      <div id="feed" class="feed" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

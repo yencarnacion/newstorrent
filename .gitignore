@@ -1,0 +1,4 @@
+.env
+newstorrent
+*.log
+go.sum
